@@ -1,0 +1,5 @@
+IF DB_ID(N'EsunRevenueDb') IS NULL
+BEGIN
+    CREATE DATABASE [EsunRevenueDb];
+END
+GO
